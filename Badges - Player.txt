@@ -361,7 +361,7 @@
     {
       "id": "v-dv",
       "name": "Dolby Vision",
-      "pattern": "(?i)^(?=.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b)(?!.*\\batmos\\b)(?!.*\\btrue[\\s._-]?hd\\b)(?!.*\\b(?:dd[25][. ][01]|ac-?3)\\b)",
+      "pattern": "(?i)^(?=.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b)",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#0B0B0B",
@@ -427,13 +427,13 @@
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
       "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-atmos-vision.png?raw=true",
-      "isEnabled": true,
+      "isEnabled": false,
       "groupId": "ga"
     },
     {
       "id": "a-atmos",
       "name": "Atmos",
-      "pattern": "(?i)^(?=.*\\batmos\\b)(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b)",
+      "pattern": "(?i)^(?=.*\\batmos\\b)",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
@@ -451,13 +451,13 @@
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
       "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-truehd-vision.png?raw=true",
-      "isEnabled": true,
+      "isEnabled": false,
       "groupId": "ga"
     },
     {
       "id": "a-truehd",
       "name": "TrueHD",
-      "pattern": "(?i)^(?=.*\\btrue[\\s._-]?hd\\b)(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b(?!.*\\batmos\\b))",
+      "pattern": "(?i)^(?=.*\\btrue[\\s._-]?hd\\b)",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
@@ -523,13 +523,13 @@
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
       "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-digital-vision.png?raw=true",
-      "isEnabled": true,
+      "isEnabled": false,
       "groupId": "ga"
     },
     {
       "id": "a-ddp",
       "name": "DD+",
-      "pattern": "(?i)^(?=.*(?:\\bddp(?:[ .]?[257]\\.[01])?|\\bdd\\+|\\beac-?3|\\be-?ac-?3))(?!.*\\btrue[\\s._-]?hd\\b)(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b(?!.*\\batmos\\b)(?=.*\\batmos\\b))",
+      "pattern": "(?i)^(?=.*(?:\\bddp(?:[ .]?[257]\\.[01])?|\\bdd\\+|\\beac-?3|\\be-?ac-?3))(?!.*\\btrue[\\s._-]?hd\\b)",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
@@ -541,7 +541,7 @@
     {
       "id": "a-dd",
       "name": "DD",
-      "pattern": "(?i)^(?=.*\\b(?:dd[25][. ][01]|ac-?3)\\b)(?!.*(?:\\bddp|\\bdd\\+|\\beac-?3|\\be-?ac-?3))(?!.*\\btrue[\\s._-]?hd\\b)(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b(?!.*\\batmos\\b))",
+      "pattern": "(?i)^(?=.*\\b(?:dd[25][. ][01]|ac-?3)\\b)(?!.*(?:\\bddp|\\bdd\\+|\\beac-?3|\\be-?ac-?3))(?!.*\\btrue[\\s._-]?hd\\b)",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
