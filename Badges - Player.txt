@@ -366,7 +366,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#0B0B0B",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-vision.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/dolby-vision.png?raw=true",
       "isEnabled": true,
       "groupId": "gv"
     },
@@ -438,7 +438,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-atmos.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/Logo_Dolby_Atmos.webp?raw=true",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -462,7 +462,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-truehd.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/Dolby_TrueHD.webp?raw=true",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -531,10 +531,10 @@
       "name": "DD+",
       "pattern": "(?i)^(?=.*(?:\\bddp(?:[ .]?[257]\\.[01])?|\\bdd\\+|\\beac-?3|\\be-?ac-?3))(?!.*\\btrue[\\s._-]?hd\\b)",
       "tagColor": "#00000000",
-      "borderColor": "#a1a1a1",
+      "borderColor": "#A1A1A1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-digital-plus.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/Dolby-Digital-Plus.webp?raw=true",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -546,7 +546,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-digital.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/Dolby-Digital.webp?raw=true",
       "isEnabled": true,
       "groupId": "ga"
     },
