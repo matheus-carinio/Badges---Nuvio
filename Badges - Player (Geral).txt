@@ -419,18 +419,6 @@
       "groupId": "gv"
     },
     {
-      "id": "a-atmos-dv",
-      "name": "Atmos + Vision",
-      "pattern": "(?i)^(?=.*\\batmos\\b)(?=.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b)",
-      "tagColor": "#00000000",
-      "borderColor": "#a1a1a1",
-      "textColor": "#FFFFFF",
-      "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-atmos-vision.png?raw=true",
-      "isEnabled": false,
-      "groupId": "ga"
-    },
-    {
       "id": "a-atmos",
       "name": "Atmos",
       "pattern": "(?i)^(?=.*\\batmos\\b)",
@@ -440,18 +428,6 @@
       "tagStyle": "bordered",
       "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-atmos.png?raw=true",
       "isEnabled": true,
-      "groupId": "ga"
-    },
-    {
-      "id": "a-truehd-dv",
-      "name": "TrueHD + Vision",
-      "pattern": "(?i)^(?=.*\\btrue[\\s._-]?hd\\b)(?=.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b)(?!.*\\batmos\\b)",
-      "tagColor": "#00000000",
-      "borderColor": "#a1a1a1",
-      "textColor": "#FFFFFF",
-      "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-truehd-vision.png?raw=true",
-      "isEnabled": false,
       "groupId": "ga"
     },
     {
@@ -512,18 +488,6 @@
       "tagStyle": "bordered",
       "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dts.png?raw=true",
       "isEnabled": true,
-      "groupId": "ga"
-    },
-    {
-      "id": "a-dd-dv",
-      "name": "Digital + Vision",
-      "pattern": "(?i)^(?=.*\\b(?:dd[25][. ][01]|ac-?3)\\b)(?!.*(?:\\bddp(?:[ .]?[257]\\.[01])?|\\bdd\\+|\\beac-?3|\\be-?ac-?3))(?!.*\\btrue[\\s._-]?hd\\b)(?!.*\\batmos\\b)(?=.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b)",
-      "tagColor": "#00000000",
-      "borderColor": "#a1a1a1",
-      "textColor": "#FFFFFF",
-      "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-digital-vision.png?raw=true",
-      "isEnabled": false,
       "groupId": "ga"
     },
     {
