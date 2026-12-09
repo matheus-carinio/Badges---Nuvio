@@ -426,7 +426,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-atmos.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/dolby-atmos-2.png?raw=true",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -438,7 +438,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-truehd.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/dolby-true-hd-2.png?raw=true",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -457,19 +457,19 @@
     {
       "id": "a-dtshdma",
       "name": "DTS-HD MA",
-      "pattern": "(?i)^(?=.*\\bdts\\b)(?=.*\\bma\\b)(?!.*\\bdts[-_.: ]?x\\b)",
+      "pattern": "(?i)^(?=.*\\bdts\\b)(?=.*\\bma\\b)",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dts-hd-ma.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/dts-hd-ma-2.png?raw=true",
       "isEnabled": true,
       "groupId": "ga"
     },
     {
       "id": "a-dtshd",
       "name": "DTS-HD",
-      "pattern": "(?i)^(?=.*\\bdts\\b)(?=.*\\bhd\\b)(?!.*\\bma\\b)(?!.*\\bdts[-_.: ]?x\\b)",
+      "pattern": "(?i)^(?=.*\\bdts\\b)(?=.*\\bhd\\b)(?!.*\\bma\\b)",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
@@ -481,7 +481,7 @@
     {
       "id": "a-dts",
       "name": "DTS",
-      "pattern": "(?i)^(?=.*\\bdts\\b)(?!.*\\bdts[-_.: ]?x\\b)(?!.*\\bdts\\b.*\\bhd\\b)(?!.*\\bdts\\b.*\\bma\\b)",
+      "pattern": "(?i)^(?=.*\\bdts\\b)(?!.*\\bdts\\b.*\\bhd\\b)(?!.*\\bdts\\b.*\\bma\\b)",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
@@ -498,7 +498,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-digital-plus.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/dolby-digital-plus-v2.png?raw=true",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -510,7 +510,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-digital.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/dolby-digital-2.png?raw=true",
       "isEnabled": true,
       "groupId": "ga"
     },
