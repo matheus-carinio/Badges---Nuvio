@@ -498,7 +498,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/dolby-digital-plus-v2.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/dolby-digital-plus-2.png?raw=true",
       "isEnabled": true,
       "groupId": "ga"
     },
